@@ -19,12 +19,12 @@ Login und Register: <br>
 - Was für Informationen werden in den jeweiligen Formularfeldern erfasst?
 - Was für ein Typ von Informationen werden in den jeweiligen Formularfeldern erfasst?
 
+## Validierung
+- Sind alle benötigten Daten vorhanden (alle Pflichtfelder ausgefüllt)?
+- Entsprechen die Daten dem gewünschten Format (Email, PLZ etc.)?
+
+## Datenbank
+## Testfälle
+
 ## Roadmap
-Trello Board -> user stories hinzufügen = mehrwert für kunde 
-
-
-
-Validierung
-Datenbank
-Testfälle
-Roadmap
+Trello Board -> User Stories hinzufügen = Mehrwert für Kunde 
