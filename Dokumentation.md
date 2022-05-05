@@ -13,12 +13,17 @@ Z.b Logout -> Der Zweck dieser Seite ist sich aus zu logen.
 Login und Register: <br>
 ![image](https://user-images.githubusercontent.com/69680222/166927776-7c6424aa-aeeb-42d0-9ba0-893fc7b250c7.png)
 
+## Formulare
+- Wie sollen die Formularfelder strukturiert werden (Skizze)?
+- Was für eine Bezeichnung soll das jeweiligen Formularfeld erhalten?
+- Was für Informationen werden in den jeweiligen Formularfeldern erfasst?
+- Was für ein Typ von Informationen werden in den jeweiligen Formularfeldern erfasst?
+
 ## Roadmap
 Trello Board -> user stories hinzufügen = mehrwert für kunde 
 
-Titel & Team
-Sitemap
-Formulare
+
+
 Validierung
 Datenbank
 Testfälle
