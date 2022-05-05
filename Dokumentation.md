@@ -6,8 +6,12 @@ Der Zweck des Dokumentes ist es, um unser wissen Dokumentieren zu können.
 Auch wollen wir mir diesem Dokument, die verschiedenen Schritte eines Projekt aufzeigen.
 
 ## Sidemap und deren Zwecke
-Nötig falls auf der Webseite mehrere Seiten.
-Z.b Logout -> Der Zweck dieser Seite ist sich aus zu logen.
+| Name | Route | Inhalt/Beschreibung |
+| -------- | -------- | -------- |
+| Home | UNBEKANNT | Startseite mit Navigation |
+| Register | UNBEKANNT | Neu Benutzer können sich Registrieren |
+| Login | UNBEKANNT | Benutzer können sich Einloggen |
+
 
 ## Mockups
 Login und Register: <br>
