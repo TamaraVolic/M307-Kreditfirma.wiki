@@ -23,6 +23,7 @@ Login und Register: <br>
 - Was für Informationen werden in den jeweiligen Formularfeldern erfasst?
 - Was für ein Typ von Informationen werden in den jeweiligen Formularfeldern erfasst?
 
+
 ## Validierung
 - Sind alle benötigten Daten vorhanden (alle Pflichtfelder ausgefüllt)?
 - Entsprechen die Daten dem gewünschten Format (Email, PLZ etc.)?
