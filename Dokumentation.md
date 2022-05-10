@@ -8,7 +8,10 @@ Auch wollen wir mir diesem Dokument, die verschiedenen Schritte eines Projekt au
 ## Sidemap und deren Zwecke
 | Name | Route | Inhalt/Beschreibung |
 | -------- | -------- | -------- |
-| Home | UNBEKANNT | Startseite mit Navigation |
+| Home | /home | Startseite mit Navigation |
+| Kreditliste | /creditlist | Alle Kredite werden aufgelistet |
+| Kredit erfassen | /createcredit | Man kann einen neuen Kredit erfassen |
+| Kredit editieren| /editcredit| Man kann seinen Kredit editieren |
 | Register | UNBEKANNT | Neu Benutzer können sich Registrieren |
 | Login | UNBEKANNT | Benutzer können sich Einloggen |
 
