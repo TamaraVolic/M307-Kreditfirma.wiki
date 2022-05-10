@@ -17,8 +17,19 @@ Auch wollen wir mir diesem Dokument, die verschiedenen Schritte eines Projekt au
 
 
 ## Mockups
-Login und Register: <br>
-![image](https://user-images.githubusercontent.com/69680222/166927776-7c6424aa-aeeb-42d0-9ba0-893fc7b250c7.png)
+Willkommens Seite: <br>
+<img width="623" alt="image" src="https://user-images.githubusercontent.com/69680222/167629264-85e3b6e7-9017-46be-8dc7-6f83ab6da923.png">
+
+Login Seite: <br>
+<img width="627" alt="image" src="https://user-images.githubusercontent.com/69680222/167629565-11fa353f-7760-4143-a0aa-a8da5a090fb3.png">
+
+Register Seite: <br>
+<img width="637" alt="image" src="https://user-images.githubusercontent.com/69680222/167629955-ee5b006d-0be7-468b-b4b0-bc605f4282fd.png">
+
+Menu + Benutzer: <br>
+<img width="419" alt="image" src="https://user-images.githubusercontent.com/69680222/167629718-0406ad40-e342-430d-aa93-02b3c73b9a18.png">
+
+
 
 ## Formulare
 - Wie sollen die Formularfelder strukturiert werden (Skizze)?
