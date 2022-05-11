@@ -78,7 +78,7 @@ Krediteintrag in der Datenbank:
 
 Bearbeiteter Eintrag auf der Webseite:
 
-<img src="https://media.discordapp.net/attachments/913723695967641600/973902726306070528/unknown.png>
+<img src="https://media.discordapp.net/attachments/913723695967641600/973902726306070528/unknown.png">
 
 Bearbeiteter Eintrag in der Datenbank:
 
