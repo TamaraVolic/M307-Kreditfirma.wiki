@@ -32,10 +32,12 @@ Menu + Benutzer: <br>
 
 
 ## Formulare
-- Wie sollen die Formularfelder strukturiert werden (Skizze)?
 - Was für eine Bezeichnung soll das jeweiligen Formularfeld erhalten?
 - Was für Informationen werden in den jeweiligen Formularfeldern erfasst?
+Für das Kreieren eines Kredits müssen diese Felder befüllt werden:
+*Screen*
 - Was für ein Typ von Informationen werden in den jeweiligen Formularfeldern erfasst?
+
 
 
 ## Validierung
