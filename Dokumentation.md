@@ -37,11 +37,12 @@ Menu + Benutzer: <br>
 
 | Feld | Typ |
 | -------- | -------- |
-| Vorname/ Name | Um den Namen des Kredit-abheber zu kennen |
-| E-mail | Um den Kunde eine Email zu hinterlassen |
-| Telefonnummer | Falls man dem Kunden Anrufen muss |
-|  Anzahl der Raten | Definiert in wie vielen Raten der Kunde das zurückzahlen muss |
-| Kredit Paket | Gewünschte Kredit Summe auswählen |
+| Vorname | Varchar (100) |
+| Name | Varchar (100) |
+| E-mail | Varchar (100) |
+| Telefonnummer | Varchar (100) |
+|  Anzahl der Raten | int (11) |
+| Kredit Paket | int (11) |
 
 
 - Benutzerfreundlichkeit des Formulars / Informationsgruppierung
