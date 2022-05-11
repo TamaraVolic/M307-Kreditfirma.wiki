@@ -32,6 +32,13 @@ Menu + Benutzer: <br>
 
 
 ## Formulare
+Vollständigkeit der Felder
+Richtigkeit der Feld-Typen
+Benutzerfreundlichkeit des Formulars / Informationsgruppierung
+Korrekte Bearbeitungsmaske
+
+Benutzerfreundlichkeit des Formulars ist gut zu verstehen, die Feldbeschreibungen sind klar und einfach zu bedienen.
+
 - Was für eine Bezeichnung soll das jeweiligen Formularfeld erhalten?
 - Was für Informationen werden in den jeweiligen Formularfeldern erfasst?
 Für das Erstellen eines Kredites müssen diese Felder befüllt werden:<br>
@@ -40,6 +47,13 @@ Für das Erstellen eines Kredites müssen diese Felder befüllt werden:<br>
 
 
 ## Validierung
+
+- Korrekte Validierung der Formularfelder
+- Validierung auf Client- und Serverseite
+- Benutzerfreundliche Validierung / Fehlerausgabe (eine Meldung für ALLE Fehler)
+
+
+
 - Sind alle benötigten Daten vorhanden (alle Pflichtfelder ausgefüllt)?
 Für das Erstellen eines Kredites werden Felder geprüft.<br>
 
@@ -51,9 +65,15 @@ Für das Erstellen eines Kredites werden Felder geprüft.<br>
 |  Anzahl der Raten | Definiert in wie vielen Raten der Kunde das zurückzahlen muss | Kann man max. auf 10 Raten zurückzahlen und mind. 1 Rate |
 | Kredit Paket | Gewünschte Kredit Summe auswählen | Keine Validierung |
 
-- Entsprechen die Daten dem gewünschten Format (Email, PLZ etc.)?
+Werden die Validierungen nicht eingehalten gibt es für jeden Fehler eine Fehlerausgabe.
 
 ## Datenbank
+
+## Liste
+- Geforderte Informationen werden angezeigt
+- Übersichtliche Informationsanzeige / Benutzerfreundlichkeit
+- Korrekte Datendarstellung
+- Korrekte Verlinkung zu den anderen Ansichten
 
 ## Testfälle
 
