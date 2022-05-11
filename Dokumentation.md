@@ -105,7 +105,7 @@ Auf der Seite "Liste" kann man die verschiedenen Kreditbezuge sehen:
 
 
 ## Testfälle
-### Testfall Nummer 1
+### Testfall: Neuer Kredit
 
 |Zustand|Aktion|
 |--------|---------|
@@ -113,7 +113,7 @@ Auf der Seite "Liste" kann man die verschiedenen Kreditbezuge sehen:
 | Wenn| Ich gebe die folgenden Angaben ein: <br> Vorname: Max <br> Nachname: Mustermann <br> E-Mail: max.mustermann@sluz.ch <br> Telefonnummer: +41 77 449 75 00 <br> Kredit Paket: Kredit Basic: 1k <br> Anzahl der Raten: 2 <br> Ich klicke auf den Kredit Erstellen knopf. | 
 | Dann| Ein neuer Kredit wird in der Datenbank eingefügt |
 
-### Testfall Nummer 2
+### Testfall: Neuer Kredit - Validierung
 
 |Zustand|Aktion|
 |--------|---------|
@@ -121,7 +121,7 @@ Auf der Seite "Liste" kann man die verschiedenen Kreditbezuge sehen:
 | Wenn| Ich gebe die folgenden Angaben ein: <br> Vorname: Max <br> Nachname: Mustermann <br> E-Mail: max.mustermann@sluz <br> Telefonnummer: +41 77 449 75 00 <br> Kredit Paket: Kredit Basic: 1k <br> Anzahl der Raten: 2 <br> Ich klicke auf den Kredit Erstellen knopf. | 
 | Dann| Der Kredit wird nicht erstellt und ich erhalte eine Fehlermedung, die E-Mail ist nicht gültig. |
 
-### Testfall Nummer 3
+### Testfall: Creditlist
 
 |Zustand|Aktion|
 |--------|---------|
@@ -129,7 +129,7 @@ Auf der Seite "Liste" kann man die verschiedenen Kreditbezuge sehen:
 | Wenn| Ich klicke auf Kredit Übersicht. | 
 | Dann| Ich komme auf die Korrekte View, im diesem fall /creditlist |
 
-### Testfall Nummer 4
+### Testfall: Editcredit
 
 |Zustand|Aktion|
 |--------|---------|
@@ -137,7 +137,7 @@ Auf der Seite "Liste" kann man die verschiedenen Kreditbezuge sehen:
 | Wenn| Ich klicke auf den Bearbeiten knopf bei einer der Kredite. | 
 | Dann| Ich komme auf die /editcredit route. |
 
-### Testfall Nummer 5
+### Testfall: Kredit bearbeiten
 
 |Zustand|Aktion|
 |--------|---------|
@@ -145,15 +145,7 @@ Auf der Seite "Liste" kann man die verschiedenen Kreditbezuge sehen:
 | Wenn| Ich ändere die Angaben zum Kredit und Speichere. | 
 | Dann| Die Daten in der Datenbank werden akutalisiert. |
 
-### Testfall Nummer 6
-
-|Zustand|Aktion|
-|--------|---------|
-| Gegeben| Ich befinde mich auf der /edit route. | 
-| Wenn| Ich ändere die Angaben zum Kredit und Speichere. | 
-| Dann| Die Daten in der Datenbank werden akutalisiert. |
-
-### Testfall Nummer 7
+### Testfall: Fehlermeldung URL
 
 |Zustand|Aktion|
 |--------|---------|
@@ -161,7 +153,7 @@ Auf der Seite "Liste" kann man die verschiedenen Kreditbezuge sehen:
 | Wenn| Ich ändere die route manuel auf /edit | 
 | Dann| Ich erhalte den fehler "Id parameter is required" |
 
-### Testfall Nummer 8
+### Testfall: Abbrechen
 
 |Zustand|Aktion|
 |--------|---------|
@@ -169,7 +161,7 @@ Auf der Seite "Liste" kann man die verschiedenen Kreditbezuge sehen:
 | Wenn| Ich klicke auf Abbrechen. | 
 | Dann| Die ansicht der route /credilist wird angezeight.  
 
-### Testfall Nummer 9
+### Testfall: URL nicht gefunden
 
 |Zustand|Aktion|
 |--------|---------|
