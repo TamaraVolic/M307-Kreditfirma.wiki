@@ -32,8 +32,8 @@ Menu + Benutzer: <br>
 
 
 ## Formulare
-- Vollständigkeit der Felder
-- Richtigkeit der Feld-Typen
+Datenbank basierend...
+Die Typen der verschiedenen Formularfelder:
 
 | Feld | Typ |
 | -------- | -------- |
@@ -41,17 +41,13 @@ Menu + Benutzer: <br>
 | Name | Varchar (100) |
 | E-mail | Varchar (100) |
 | Telefonnummer | Varchar (100) |
-|  Anzahl der Raten | int (11) |
+| Anzahl der Raten | int (11) |
 | Kredit Paket | int (11) |
 
-
-- Benutzerfreundlichkeit des Formulars / Informationsgruppierung
-- Korrekte Bearbeitungsmaske
-
 Benutzerfreundlichkeit des Formulars ist gut zu verstehen, die Feldbeschreibungen sind klar und einfach zu bedienen.
+Bearbeiten kann man das Feld in dem man das kleine Bearbeiten Icon anklickt: <br>
+<img width="960" alt="image" src="https://user-images.githubusercontent.com/69680222/167833888-fddbd6e7-22f5-4e4b-ac9d-215a5e5bf6c1.png">
 
-- Was für eine Bezeichnung soll das jeweiligen Formularfeld erhalten?
-- Was für Informationen werden in den jeweiligen Formularfeldern erfasst?
 Für das Erstellen eines Kredites müssen diese Felder befüllt werden:<br>
 <img width="674" alt="image" src="https://user-images.githubusercontent.com/69680222/167815376-65fafb46-8dc7-473b-b5b2-b6f301891d69.png">
 <br> - Was für ein Typ von Informationen werden in den jeweiligen Formularfeldern erfasst?
@@ -72,23 +68,17 @@ Die Serverseitige Validierung wird durch ValidationController.php gehandhabt, Cl
 | Kredit Paket | Gewünschte Kredit Summe auswählen | Keine Validierung |
 
 ## Datenbank
+- Korrekt erstellte Datenbanktabelle
+- Korrekte und vollständige Speicherung der Daten
+- Korrekte Verknüpfung der Datenbanktabellen
 
-Datenspeicherung (7.5 P)
-Korrekt erstellte Datenbanktabelle
-Korrekte und vollständige Speicherung der Daten
-Korrekte Verknüpfung der Datenbanktabellen
-
-
-
-Datenmutation (5 P)
-Korrekte und vollständige Speicherung der angepassten Daten
+- Korrekte und vollständige Speicherung der angepassten Daten
 
 
 ## Liste
-- Geforderte Informationen werden angezeigt
-- Übersichtliche Informationsanzeige / Benutzerfreundlichkeit
-- Korrekte Datendarstellung
-- Korrekte Verlinkung zu den anderen Ansichten
+Auf der Seite "Liste" kann man die verschiedenen Kreditbezuge sehen:
+<img width="960" alt="image" src="https://user-images.githubusercontent.com/69680222/167834411-a4c05e71-3f9d-4337-8bf0-008ada901fbd.png">
+
 
 ## Testfälle
 - Durchführung der Testfälle
