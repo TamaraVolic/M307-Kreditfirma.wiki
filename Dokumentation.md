@@ -34,6 +34,16 @@ Menu + Benutzer: <br>
 ## Formulare
 - Vollständigkeit der Felder
 - Richtigkeit der Feld-Typen
+
+| Feld | Typ |
+| -------- | -------- |
+| Vorname/ Name | Um den Namen des Kredit-abheber zu kennen |
+| E-mail | Um den Kunde eine Email zu hinterlassen |
+| Telefonnummer | Falls man dem Kunden Anrufen muss |
+|  Anzahl der Raten | Definiert in wie vielen Raten der Kunde das zurückzahlen muss |
+| Kredit Paket | Gewünschte Kredit Summe auswählen |
+
+
 - Benutzerfreundlichkeit des Formulars / Informationsgruppierung
 - Korrekte Bearbeitungsmaske
 
