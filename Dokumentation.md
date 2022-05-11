@@ -61,7 +61,7 @@ Die Serverseitige Validierung wird durch ValidationController.php gehandhabt, Cl
 
 | Feld | Nutzen | Pflicht |
 | -------- | -------- | -------- |
-| Vorname/ Name | Um den Namen des Kredit-abheber zu kennen | Groß und klein Buchstaben müssen beinhaltet sein und keine Zahlen |
+| Vorname/ Name | Um den Namen des Kredit-abheber zu kennen | Groß und klein Buchstaben müssen beinhaltet sein|
 | E-mail | Um den Kunde eine Email zu hinterlassen | Es muss eine @ stehen und ein . |
 | Telefonnummer | Falls man dem Kunden Anrufen muss | Es muss ein + am Anfang stehen und nur Zahlen beinhalten|
 |  Anzahl der Raten | Definiert in wie vielen Raten der Kunde das zurückzahlen muss | Kann man max. auf 10 Raten zurückzahlen und mind. 1 Rate |
