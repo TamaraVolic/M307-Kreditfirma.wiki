@@ -48,14 +48,9 @@ Für das Erstellen eines Kredites müssen diese Felder befüllt werden:<br>
 
 ## Validierung
 
-- Korrekte Validierung der Formularfelder
-- Validierung auf Client- und Serverseite
-- Benutzerfreundliche Validierung / Fehlerausgabe (eine Meldung für ALLE Fehler)
-
-
-
-- Sind alle benötigten Daten vorhanden (alle Pflichtfelder ausgefüllt)?
-Für das Erstellen eines Kredites werden Felder geprüft.<br>
+Für das Erstellen eines Kredites werden die verschiedenen Felder geprüft.<br>
+Werden die Validierungen nicht eingehalten gibt es für jeden Fehler eine Fehlerausgabe.
+Die Serverseitige Validierung wird durch ValidationController.php gehandhabt, Clientseitig wird im Vordergrund wird das Datum validiert.
 
 | Feld | Nutzen | Pflicht |
 | -------- | -------- | -------- |
@@ -64,8 +59,6 @@ Für das Erstellen eines Kredites werden Felder geprüft.<br>
 | Telefonnummer | Falls man dem Kunden Anrufen muss | Es muss ein + am Anfang stehen und nur Zahlen beinhalten|
 |  Anzahl der Raten | Definiert in wie vielen Raten der Kunde das zurückzahlen muss | Kann man max. auf 10 Raten zurückzahlen und mind. 1 Rate |
 | Kredit Paket | Gewünschte Kredit Summe auswählen | Keine Validierung |
-
-Werden die Validierungen nicht eingehalten gibt es für jeden Fehler eine Fehlerausgabe.
 
 ## Datenbank
 
