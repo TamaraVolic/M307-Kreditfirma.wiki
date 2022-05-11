@@ -94,6 +94,10 @@ Kredite:
 
 <img src="https://media.discordapp.net/attachments/913723695967641600/973899792633708594/unknown.png">
 
+Beziehung:
+
+<img src="https://media.discordapp.net/attachments/913723695967641600/973902046694608916/datenbang.png">
+
 
 ## Liste
 Auf der Seite "Liste" kann man die verschiedenen Kreditbezuge sehen:
