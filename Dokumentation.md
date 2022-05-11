@@ -76,6 +76,14 @@ Krediteintrag in der Datenbank:
 
 <img src="https://media.discordapp.net/attachments/913723695967641600/973899379901603840/unknown.png">
 
+Bearbeiteter Eintrag auf der Webseite:
+
+<img src="https://media.discordapp.net/attachments/913723695967641600/973902726306070528/unknown.png>
+
+Bearbeiteter Eintrag in der Datenbank:
+
+<img src="https://media.discordapp.net/attachments/913723695967641600/973903357154590770/unknown.png">
+
 Datenbank Tabellen:
 
 Kredit Pakete:
