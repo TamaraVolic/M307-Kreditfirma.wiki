@@ -34,14 +34,14 @@ Menu + Benutzer: <br>
 ## Formulare
 - Was für eine Bezeichnung soll das jeweiligen Formularfeld erhalten?
 - Was für Informationen werden in den jeweiligen Formularfeldern erfasst?
-Für das Erstellen eines Kredites müssen diese Felder befüllt werden:
+Für das Erstellen eines Kredites müssen diese Felder befüllt werden:<br>
 <img width="674" alt="image" src="https://user-images.githubusercontent.com/69680222/167815376-65fafb46-8dc7-473b-b5b2-b6f301891d69.png">
 - Was für ein Typ von Informationen werden in den jeweiligen Formularfeldern erfasst?
 
 
 ## Validierung
 - Sind alle benötigten Daten vorhanden (alle Pflichtfelder ausgefüllt)?
-Für das Erstellen eines Kredites werden Felder geprüft.
+Für das Erstellen eines Kredites werden Felder geprüft.<br>
 
 | Feld | Nutzen | Pflicht |
 | -------- | -------- | -------- |
