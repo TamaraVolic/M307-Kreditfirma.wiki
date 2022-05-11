@@ -36,7 +36,7 @@ Menu + Benutzer: <br>
 - Was für Informationen werden in den jeweiligen Formularfeldern erfasst?
 Für das Erstellen eines Kredites müssen diese Felder befüllt werden:<br>
 <img width="674" alt="image" src="https://user-images.githubusercontent.com/69680222/167815376-65fafb46-8dc7-473b-b5b2-b6f301891d69.png">
-- Was für ein Typ von Informationen werden in den jeweiligen Formularfeldern erfasst?
+<br> - Was für ein Typ von Informationen werden in den jeweiligen Formularfeldern erfasst?
 
 
 ## Validierung
