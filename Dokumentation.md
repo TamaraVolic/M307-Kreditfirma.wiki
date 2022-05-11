@@ -62,6 +62,17 @@ Die Serverseitige Validierung wird durch ValidationController.php gehandhabt, Cl
 
 ## Datenbank
 
+Datenspeicherung (7.5 P)
+Korrekt erstellte Datenbanktabelle
+Korrekte und vollständige Speicherung der Daten
+Korrekte Verknüpfung der Datenbanktabellen
+
+
+
+Datenmutation (5 P)
+Korrekte und vollständige Speicherung der angepassten Daten
+
+
 ## Liste
 - Geforderte Informationen werden angezeigt
 - Übersichtliche Informationsanzeige / Benutzerfreundlichkeit
