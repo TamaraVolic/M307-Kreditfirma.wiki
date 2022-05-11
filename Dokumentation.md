@@ -53,7 +53,12 @@ Für das Erstellen eines Kredites werden Felder geprüft.
 - Entsprechen die Daten dem gewünschten Format (Email, PLZ etc.)?
 
 ## Datenbank
+
 ## Testfälle
+
+| Gegeben| Ich verbinde mich zu der Seite mit der /createcredit route. | 
+| Wenn| Ich gebe die folgenden Angaben ein: <br> Vorname: Max <br> Nachname: Mustermann <br> E-Mail: max.mustermann@sluz.ch <br> Telefonnummer: +41 77 449 75 00 <br> Kredit Paket: Kredit Basic: 1k <br> Anzahl der Raten: 2 <br> Ich klicke auf den Kredit Erstellen knopf. | 
+| Dann| Ein neuer Kredit wird in der Datenbank eingefügt |
 
 ## Roadmap
 Unser TrelloBoard:
