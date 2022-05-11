@@ -32,10 +32,10 @@ Menu + Benutzer: <br>
 
 
 ## Formulare
-Vollständigkeit der Felder
-Richtigkeit der Feld-Typen
-Benutzerfreundlichkeit des Formulars / Informationsgruppierung
-Korrekte Bearbeitungsmaske
+- Vollständigkeit der Felder
+- Richtigkeit der Feld-Typen
+- Benutzerfreundlichkeit des Formulars / Informationsgruppierung
+- Korrekte Bearbeitungsmaske
 
 Benutzerfreundlichkeit des Formulars ist gut zu verstehen, die Feldbeschreibungen sind klar und einfach zu bedienen.
 
@@ -76,6 +76,8 @@ Werden die Validierungen nicht eingehalten gibt es für jeden Fehler eine Fehler
 - Korrekte Verlinkung zu den anderen Ansichten
 
 ## Testfälle
+- Durchführung der Testfälle
+- Dokumentation der Testresultate
 
 
 ## Roadmap
