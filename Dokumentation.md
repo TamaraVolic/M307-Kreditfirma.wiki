@@ -34,14 +34,22 @@ Menu + Benutzer: <br>
 ## Formulare
 - Was für eine Bezeichnung soll das jeweiligen Formularfeld erhalten?
 - Was für Informationen werden in den jeweiligen Formularfeldern erfasst?
-Für das Kreieren eines Kredits müssen diese Felder befüllt werden:
-*Screen*
+Für das Erstellen eines Kredites müssen diese Felder befüllt werden:
+<img width="674" alt="image" src="https://user-images.githubusercontent.com/69680222/167815376-65fafb46-8dc7-473b-b5b2-b6f301891d69.png">
 - Was für ein Typ von Informationen werden in den jeweiligen Formularfeldern erfasst?
-
 
 
 ## Validierung
 - Sind alle benötigten Daten vorhanden (alle Pflichtfelder ausgefüllt)?
+Für das Erstellen eines Kredites werden Felder geprüft.
+| Feld | Nutzen | Pflicht |
+| -------- | -------- | -------- |
+| Vorname/ Name | Um den Namen des Kredit-abheber zu kennen | Groß und klein Buchstaben müssen beinhaltet sein und keine Zahlen |
+| E-mail | Um den Kunde eine Email zu hinterlassen | Es muss eine @ stehen und ein . |
+| Telefonnummer | Falls man dem Kunden Anrufen muss | Es muss ein + am Anfang stehen und nur Zahlen beinhalten|
+|  Anzahl der Raten | Definiert in wie vielen Raten der Kunde das zurückzahlen muss | Kann man max. auf 10 Raten zurückzahlen und mind. 1 Rate |
+| Kredit Paket | Gewünschte Kredit Summe auswählen | Keine Validierung |
+
 - Entsprechen die Daten dem gewünschten Format (Email, PLZ etc.)?
 
 ## Datenbank
